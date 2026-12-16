@@ -1,0 +1,24 @@
+cohort,method,kind,in_thesis_proposal,old_mean,old_sd,old_coverage_pct,new_mean,new_sd,new_coverage_pct,match,source
+PPG-DaLiA,WFPV-GA (DaLiA CV setting),gate,True,5.81,2.37,72.47,5.81,2.37,72.48,True,earlier PPG-DaLiA CV run
+PPG-DaLiA,WFPV-GA (DaLiA CV setting),all,True,8.91,3.65,,8.91,3.65,100.0,True,earlier PPG-DaLiA CV run (proposal: 8.9)
+PPG-DaLiA,WFPV-GA (main setting),gate,False,6.82,2.26,71.67,6.82,2.26,71.66,True,earlier PPG-DaLiA CV run
+PPG-DaLiA,WFPV-GA (main setting),all,False,9.98,3.23,,9.98,3.23,100.0,True,earlier PPG-DaLiA CV run
+PPG-DaLiA,WFPV v2 (gait module disabled),gate,False,8.0,3.3,69.0,7.97,3.25,68.92,False,earlier PPG-DaLiA run (1 decimal)
+PPG-DaLiA,WFPV v2 (gait module disabled),all,False,11.3,4.4,,11.32,4.42,100.0,True,earlier PPG-DaLiA run (1 decimal)
+IEEE SPC train,WFPV-GA (main setting),gate,True,2.11,1.08,,2.11,1.08,96.88,True,earlier IEEE SPC run; thesis proposal
+IEEE SPC train,WFPV-GA (main setting),all,False,3.2,,,3.2,2.4,100.0,True,earlier IEEE SPC run
+IEEE SPC test,WFPV-GA (main setting),gate,True,3.06,1.53,68.7,3.06,1.53,68.74,True,earlier IEEE SPC run; thesis proposal
+IEEE SPC test,WFPV-GA (main setting),all,True,9.06,,,9.06,5.81,100.0,True,earlier IEEE SPC run (proposal: 9.1)
+IEEE SPC test,WFPV-GA (DaLiA CV setting),gate,False,2.39,,70.6,2.39,0.96,70.56,True,"earlier IEEE SPC run, DaLiA CV setting"
+IEEE SPC test,WFPV-GA (DaLiA CV setting),all,False,7.7,,,7.7,4.96,100.0,True,"earlier IEEE SPC run, DaLiA CV setting"
+PPG-DaLiA,WFPV-HMM,all,False,7.75,2.86,,7.75,2.86,100.0,True,earlier WFPV-HMM run (all 15)
+PPG-DaLiA,WFPV-HMM,gate,False,7.14,2.63,92.85,7.14,2.63,92.85,True,earlier WFPV-HMM run (all 15)
+PPG-DaLiA,WFPV-HMM,conf,False,6.02,2.72,70.7,6.02,2.72,70.69,True,earlier WFPV-HMM run (all 15)
+IEEE SPC train,WFPV-HMM,all,False,2.21,,,2.21,0.75,100.0,True,earlier WFPV-HMM run
+IEEE SPC train,WFPV-HMM,conf,False,1.93,,93.0,1.93,0.49,93.29,True,earlier WFPV-HMM run
+IEEE SPC test,WFPV-HMM,all,False,6.28,,,6.28,4.53,100.0,True,earlier WFPV-HMM run
+IEEE SPC test,WFPV-HMM,conf,False,3.78,,75.94,3.78,2.69,75.94,True,earlier WFPV-HMM run
+GalaxyPPG,WFPV-GA (main setting),all,False,4.32,,,4.32,2.38,99.87,True,earlier GalaxyPPG run
+GalaxyPPG,WFPV-GA (main setting),gate,False,2.57,,87.52,2.57,1.29,87.53,True,earlier GalaxyPPG run
+GalaxyPPG,WFPV-HMM,all,False,6.52,,,6.52,3.81,99.87,True,earlier WFPV-HMM run
+GalaxyPPG,WFPV-HMM,conf,False,4.51,,77.41,4.51,3.06,77.41,True,earlier WFPV-HMM run

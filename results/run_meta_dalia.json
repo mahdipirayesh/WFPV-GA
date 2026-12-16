@@ -1,0 +1,148 @@
+{
+  "dataset": "dalia",
+  "inputs": [
+    {
+      "rec": "S1",
+      "n_labels": 4603,
+      "acc_unit": "g",
+      "tuned_cfg": "pre0.8_lo40_sd0.3_up2.0_dn1.5_sw12",
+      "lag_s": 1.36,
+      "moving_minutes": 68,
+      "seconds": 29.0
+    },
+    {
+      "rec": "S2",
+      "n_labels": 4099,
+      "acc_unit": "g",
+      "tuned_cfg": "pre0.8_lo40_sd0.3_up2.0_dn1.5_sw12",
+      "lag_s": 1.16,
+      "moving_minutes": 67,
+      "seconds": 25.3
+    },
+    {
+      "rec": "S3",
+      "n_labels": 4367,
+      "acc_unit": "g",
+      "tuned_cfg": "pre0.8_lo40_sd0.3_up2.0_dn1.5_sw12",
+      "lag_s": 1.32,
+      "moving_minutes": 68,
+      "seconds": 26.3
+    },
+    {
+      "rec": "S4",
+      "n_labels": 4572,
+      "acc_unit": "g",
+      "tuned_cfg": "pre0.8_lo40_sd0.3_up2.0_dn1.5_sw12",
+      "lag_s": 1.16,
+      "moving_minutes": 81,
+      "seconds": 30.1
+    },
+    {
+      "rec": "S5",
+      "n_labels": 4649,
+      "acc_unit": "g",
+      "tuned_cfg": "pre0.8_lo40_sd0.3_up2.0_dn1.5_sw12",
+      "lag_s": 1.36,
+      "moving_minutes": 100,
+      "seconds": 30.0
+    },
+    {
+      "rec": "S6",
+      "n_labels": 2622,
+      "acc_unit": "g",
+      "tuned_cfg": "pre0.8_lo40_sd0.3_up2.0_dn1.5_sw12",
+      "lag_s": 1.28,
+      "moving_minutes": 64,
+      "seconds": 15.6
+    },
+    {
+      "rec": "S7",
+      "n_labels": 4668,
+      "acc_unit": "g",
+      "tuned_cfg": "pre0.8_lo40_sd0.3_up2.0_dn1.5_sw12",
+      "lag_s": 1.26,
+      "moving_minutes": 66,
+      "seconds": 29.7
+    },
+    {
+      "rec": "S8",
+      "n_labels": 4037,
+      "acc_unit": "g",
+      "tuned_cfg": "pre0.8_lo40_sd0.3_up2.0_dn1.5_sw12",
+      "lag_s": 1.36,
+      "moving_minutes": 67,
+      "seconds": 24.5
+    },
+    {
+      "rec": "S9",
+      "n_labels": 4277,
+      "acc_unit": "g",
+      "tuned_cfg": "pre0.8_lo40_sd0.3_up2.0_dn1.5_sw12",
+      "lag_s": 1.24,
+      "moving_minutes": 74,
+      "seconds": 26.3
+    },
+    {
+      "rec": "S10",
+      "n_labels": 5321,
+      "acc_unit": "g",
+      "tuned_cfg": "pre0.8_lo40_sd0.3_up2.0_dn1.5_sw12",
+      "lag_s": 1.32,
+      "moving_minutes": 99,
+      "seconds": 33.9
+    },
+    {
+      "rec": "S11",
+      "n_labels": 4521,
+      "acc_unit": "g",
+      "tuned_cfg": "pre0.8_lo40_sd0.3_up2.0_dn1.5_sw12",
+      "lag_s": 1.32,
+      "moving_minutes": 84,
+      "seconds": 27.9
+    },
+    {
+      "rec": "S12",
+      "n_labels": 3954,
+      "acc_unit": "g",
+      "tuned_cfg": "pre0.8_lo40_sd0.3_up2.0_dn1.5_sw12",
+      "lag_s": 1.36,
+      "moving_minutes": 81,
+      "seconds": 24.2
+    },
+    {
+      "rec": "S13",
+      "n_labels": 4565,
+      "acc_unit": "g",
+      "tuned_cfg": "pre0.8_lo40_sd0.3_up2.0_dn1.5_sw12",
+      "lag_s": 1.2,
+      "moving_minutes": 83,
+      "seconds": 28.7
+    },
+    {
+      "rec": "S14",
+      "n_labels": 4476,
+      "acc_unit": "g",
+      "tuned_cfg": "pre0.8_lo40_sd0.3_up2.0_dn1.5_sw12",
+      "lag_s": 1.36,
+      "moving_minutes": 73,
+      "seconds": 27.5
+    },
+    {
+      "rec": "S15",
+      "n_labels": 3966,
+      "acc_unit": "g",
+      "tuned_cfg": "pre0.8_lo40_sd0.3_up2.0_dn1.5_sw12",
+      "lag_s": 1.28,
+      "moving_minutes": 66,
+      "seconds": 23.9
+    }
+  ],
+  "runtime_s": 66.3,
+  "identity_check_S5": {
+    "ga_hr_raw_identical": true,
+    "ga_hr_gated_identical": true,
+    "ga_gait_flags_identical": true,
+    "ga_conf_on_gait_windows_identical": true,
+    "nogait_identical_to_wfpv_v2": true
+  }
+}

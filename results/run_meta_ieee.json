@@ -1,0 +1,168 @@
+{
+  "dataset": "ieee",
+  "inputs": [
+    {
+      "split": "train",
+      "n_windows": 1768,
+      "n_recordings": 12,
+      "labels_per_recording": [
+        148,
+        148,
+        140,
+        146,
+        146,
+        150,
+        143,
+        160,
+        149,
+        149,
+        143,
+        146
+      ],
+      "acc_axis_median_abs_g": 0.46799999999999997
+    },
+    {
+      "split": "test",
+      "n_windows": 1328,
+      "n_recordings": 10,
+      "labels_per_recording": [
+        142,
+        137,
+        144,
+        152,
+        101,
+        157,
+        132,
+        142,
+        121,
+        100
+      ],
+      "acc_axis_median_abs_g": 0.4992
+    },
+    {
+      "dalia_tuned_setting_applied": "pre0.8_lo40_sd0.3_up2.0_dn1.5_sw12"
+    },
+    {
+      "lags": [
+        {
+          "rec": "train_01",
+          "lag_s": -0.32,
+          "moving_minutes": 5
+        },
+        {
+          "rec": "train_02",
+          "lag_s": 0.48,
+          "moving_minutes": 5
+        },
+        {
+          "rec": "train_03",
+          "lag_s": 0.26,
+          "moving_minutes": 4
+        },
+        {
+          "rec": "train_04",
+          "lag_s": -0.1,
+          "moving_minutes": 4
+        },
+        {
+          "rec": "train_05",
+          "lag_s": 0.12000000000000001,
+          "moving_minutes": 4
+        },
+        {
+          "rec": "train_06",
+          "lag_s": -0.32,
+          "moving_minutes": 5
+        },
+        {
+          "rec": "train_07",
+          "lag_s": 0.5,
+          "moving_minutes": 4
+        },
+        {
+          "rec": "train_08",
+          "lag_s": -0.32,
+          "moving_minutes": 5
+        },
+        {
+          "rec": "train_09",
+          "lag_s": -0.16,
+          "moving_minutes": 5
+        },
+        {
+          "rec": "train_10",
+          "lag_s": 0.04,
+          "moving_minutes": 5
+        },
+        {
+          "rec": "train_11",
+          "lag_s": 0.04,
+          "moving_minutes": 4
+        },
+        {
+          "rec": "train_12",
+          "lag_s": 0.04,
+          "moving_minutes": 4
+        },
+        {
+          "rec": "test_01",
+          "lag_s": 0.04,
+          "moving_minutes": 4
+        },
+        {
+          "rec": "test_02",
+          "lag_s": 0.26,
+          "moving_minutes": 4
+        },
+        {
+          "rec": "test_03",
+          "lag_s": 0.14,
+          "moving_minutes": 4
+        },
+        {
+          "rec": "test_04",
+          "lag_s": 0.12,
+          "moving_minutes": 5
+        },
+        {
+          "rec": "test_05",
+          "lag_s": 0.12,
+          "moving_minutes": 3
+        },
+        {
+          "rec": "test_06",
+          "lag_s": 0.12,
+          "moving_minutes": 5
+        },
+        {
+          "rec": "test_07",
+          "lag_s": 0.1,
+          "moving_minutes": 4
+        },
+        {
+          "rec": "test_08",
+          "lag_s": 0.12,
+          "moving_minutes": 4
+        },
+        {
+          "rec": "test_09",
+          "lag_s": -0.04,
+          "moving_minutes": 4
+        },
+        {
+          "rec": "test_10",
+          "lag_s": 0.12,
+          "moving_minutes": 3
+        }
+      ]
+    }
+  ],
+  "runtime_s": 11.6,
+  "identity_check_train_01": {
+    "ga_hr_raw_identical": true,
+    "ga_hr_gated_identical": true,
+    "ga_gait_flags_identical": true,
+    "ga_conf_on_gait_windows_identical": true,
+    "nogait_identical_to_wfpv_v2": true
+  }
+}

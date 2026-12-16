@@ -1,0 +1,10 @@
+recording,hours_of_signal,method,seconds_median,seconds_per_hour_of_signal
+PPG-DaLiA S1,2.559,WFPV-GA,2.94,1.15
+PPG-DaLiA S1,2.559,WFPV v2 (no gait),1.89,0.74
+PPG-DaLiA S1,2.559,WFPV-HMM,2.02,0.79
+IEEE SPC train_01,0.084,WFPV-GA,0.09,1.05
+IEEE SPC train_01,0.084,WFPV v2 (no gait),0.04,0.48
+IEEE SPC train_01,0.084,WFPV-HMM,0.07,0.89
+GalaxyPPG P13 (longest segment),0.907,WFPV-GA,0.8,0.89
+GalaxyPPG P13 (longest segment),0.907,WFPV v2 (no gait),0.5,0.55
+GalaxyPPG P13 (longest segment),0.907,WFPV-HMM,0.66,0.73

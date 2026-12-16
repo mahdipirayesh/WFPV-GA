@@ -1,0 +1,15 @@
+# raw data and derived inputs (download with scripts/download_data.sh)
+data/*
+!data/README.md
+cache/
+# environment and logs
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+*.out
+*.err
+.pytest_cache/
+.DS_Store
+# per-window outputs are committed compressed (results/windows_*.csv.gz)
+results/windows_*.csv

@@ -1,0 +1,12 @@
+group,method,policy,reported_mean,reported_sd,reported_coverage_pct,new_mean,new_sd,new_coverage_pct,new_useful10_pct,match_1dp
+"treadmill, test P13-P24",WFPV-GA (main setting),rejection gate,9.4,7.9,83.0,9.42,7.95,82.7,67.1,True
+"treadmill, design P02-P12",WFPV-GA (main setting),rejection gate,4.5,4.0,,4.49,4.07,89.7,82.4,False
+"treadmill, test P13-P24",WFPV-GA (main setting),every window,13.2,10.1,100.0,13.19,10.1,100.0,72.1,True
+"treadmill, test P13-P24",WFPV v2 (gait module disabled),rejection gate,40.2,25.9,79.0,40.18,25.91,78.9,33.2,True
+"treadmill, test P13-P24",WFPV v2 (gait module disabled),every window,38.6,22.3,100.0,38.55,22.27,100.0,37.7,True
+"non-treadmill, test P13-P24",WFPV-GA (main setting),rejection gate,2.1,1.1,,2.13,1.13,86.5,83.2,True
+"non-treadmill, test P13-P24",WFPV v2 (gait module disabled),rejection gate,2.8,1.6,,2.83,1.59,87.4,82.8,True
+"non-treadmill, test P13-P24",WFPV-GA (main setting),every window,4.0,2.4,,4.05,2.37,99.8,89.2,True
+"non-treadmill, test P13-P24",WFPV v2 (gait module disabled),every window,4.5,2.6,,4.5,2.56,99.8,88.6,True
+"treadmill, test P13-P24",Galaxy Watch native HR,native,12.6,14.2,37.0,12.57,14.21,36.6,26.0,True
+"treadmill, design P02-P12",Galaxy Watch native HR,native,7.7,10.0,,7.74,10.02,33.7,28.5,True

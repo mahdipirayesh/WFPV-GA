@@ -1,0 +1,22 @@
+dataset,method,year,family,mae,sd,coverage_note,source,verify_note
+PPG-DaLiA,TAPIR,2020,signal processing,7.57,1.44,every window (assumed),QE slide 14,check value and protocol in the original paper
+PPG-DaLiA,CurToSS,2020,signal processing,5.04,2.8,every window (assumed),QE slide 14,check value and protocol in the original paper
+PPG-DaLiA,SpaMa,2016,signal processing,15.56,7.5,every window (assumed),QE slide 14 (as reported by Reiss et al. 2019),check value and protocol in the original paper
+PPG-DaLiA,Schaeck et al.,2017,signal processing,20.45,7.1,every window (assumed),QE slide 14 (as reported by Reiss et al. 2019),check value and protocol in the original paper
+PPG-DaLiA,WFPV (Temko),2017,signal processing,11,,every window (assumed),QE talk script ('almost 11'),approximate; find the exact value and its source
+PPG-DaLiA,KID-PPG,2024,deep learning,2.85,1.07,every window (assumed),QE slide 14,check value and protocol in the original paper
+PPG-DaLiA,EnhancePPG,2024,deep learning,3.54,,every window (assumed),QE slide 14,check value and protocol in the original paper
+PPG-DaLiA,BeliefPPG,2023,deep learning,3.57,1.40,every window (assumed),QE slide 14,check value and protocol in the original paper
+PPG-DaLiA,KID-PPG (adaptive + attention),2024,deep learning,3.70,2.09,every window (assumed),QE slide 14,check value and protocol in the original paper
+PPG-DaLiA,Q-PPG / TEMPONet,2021,deep learning,4.36,,every window (assumed),QE slide 14,check value and protocol in the original paper
+PPG-DaLiA,MH Conv-LSTM,2021,deep learning,6.28,3.5,every window (assumed),QE slide 14,check value and protocol in the original paper
+PPG-DaLiA,Deep PPG,2019,deep learning,7.65,4.2,every window (assumed),QE slide 14,check value and protocol in the original paper
+IEEE SPC train,CurToSS,2020,signal processing,2.2,,every window (assumed),QE slide 14,check value and protocol in the original paper
+IEEE SPC train,TAPIR,2020,signal processing,2.5,1.2,every window (assumed),QE slide 14,check value and protocol in the original paper
+IEEE SPC train,BeliefPPG,2023,deep learning,1.75,0.8,every window (assumed),QE slide 14,check value and protocol in the original paper
+IEEE SPC train,Deep PPG,2019,deep learning,4.0,5.4,every window (assumed),QE slide 14,check value and protocol in the original paper
+IEEE SPC test,CurToSS,2020,signal processing,4.5,,every window (assumed),QE slide 14,check value and protocol in the original paper
+IEEE SPC test,TAPIR,2020,signal processing,5.9,3.5,every window (assumed),QE slide 14,check value and protocol in the original paper
+IEEE SPC test,WFPV (Temko),2017,signal processing,2,,every window (assumed),QE talk script ('about 2'),approximate; find the exact value and its source
+IEEE SPC test,BeliefPPG,2023,deep learning,3.78,2.2,every window (assumed),QE slide 14,check value and protocol in the original paper
+IEEE SPC test,Deep PPG,2019,deep learning,16.51,16.1,every window (assumed),QE slide 14,check value and protocol in the original paper

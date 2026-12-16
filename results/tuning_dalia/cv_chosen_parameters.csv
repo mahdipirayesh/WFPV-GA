@@ -1,0 +1,4 @@
+fold,test_subjects,chosen_cfg,id,pre_lo,hr_lo,gait_sd,hmm_up,hmm_down,spec_win,train_raw_MAE,train_raw_MAE_default
+1,S1 S2 S3 S8 S10,25,pre0.8_lo40_sd0.3_up2.0_dn1.5_sw12,0.8,40,0.3,2.0,1.5,12,9.210644160096788,10.022997764941882
+2,S6 S7 S12 S14 S15,25,pre0.8_lo40_sd0.3_up2.0_dn1.5_sw12,0.8,40,0.3,2.0,1.5,12,9.895601817883707,10.602671676221753
+3,S4 S5 S9 S11 S13,25,pre0.8_lo40_sd0.3_up2.0_dn1.5_sw12,0.8,40,0.3,2.0,1.5,12,7.612540624113724,9.30212277057142

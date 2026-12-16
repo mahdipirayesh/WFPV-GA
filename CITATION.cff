@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this software or its results, please cite it as below."
+title: "WFPV-GA: gait-aware wrist-PPG heart-rate estimation with a per-second confidence"
+version: 1.0.0
+date-released: "2026-12-16"
+license: MIT
+repository-code: "https://github.com/mahdipirayesh/wfpv-ga"
+authors:
+  - family-names: "Pirayesh Shirazi Nejad"
+    given-names: "Mahdi"
+    affiliation: "Department of Electrical and Computer Engineering, University of California, Davis"
+keywords:
+  - photoplethysmography
+  - heart rate
+  - motion artifacts
+  - selective prediction
+  - wearables
+preferred-citation:
+  type: unpublished
+  title: "Heart Rate Estimation from Wrist Photoplethysmography During Walking and Running, with Selective Reporting by Posterior Confidence"
+  authors:
+    - family-names: "Pirayesh Shirazi Nejad"
+      given-names: "Mahdi"
+    - family-names: "Tarighat"
+      given-names: "MohammadNavid"
+    - family-names: "Miao"
+      given-names: "Ning"
+    - family-names: "Kay"
+      given-names: "Edwin"
+    - family-names: "Homayoun"
+      given-names: "Houman"
+  year: 2026

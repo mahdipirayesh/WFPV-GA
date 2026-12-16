@@ -1,0 +1,7 @@
+{
+  "ga_hr_raw_identical": true,
+  "ga_hr_gated_identical": true,
+  "ga_gait_flags_identical": true,
+  "ga_conf_on_gait_windows_identical": true,
+  "nogait_identical_to_wfpv_v2": true
+}

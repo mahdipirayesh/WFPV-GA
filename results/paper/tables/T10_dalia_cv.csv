@@ -1,0 +1,4 @@
+Setting,Every window,Gate
+Main setting (no tuning on DaLiA),9.98 ± 3.23,6.82 ± 2.26 (72%)
+"Main setting, HR floor 40 BPM",9.51 ± 3.84,5.98 ± 2.32 (70%)
+CV-chosen setting (each fold),8.91 ± 3.65,5.81 ± 2.37 (72%)

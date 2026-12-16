@@ -1,0 +1,34 @@
+dataset,method,family,year,mae,sd,coverage,wfpv_ga_coverage_at_this_mae,source,verify_note
+PPG-DaLiA,"WFPV-GA (ours), every window",this work,,8.906262200698073,3.6515636568977636,1.0,,this work,
+PPG-DaLiA,"WFPV-GA (ours), gate",this work,,5.806996406731985,2.3689879367536926,0.7248102932670951,,this work,
+PPG-DaLiA,"WFPV-GA (ours), gate + conf >= 0.5",this work,,5.064118842228072,2.3468465644437693,0.6722738449946629,,this work,
+PPG-DaLiA,"WFPV-HMM (ours), every window",this work,,7.747751803165633,2.8567551038925854,1.0,,this work,
+PPG-DaLiA,TAPIR,signal processing,2020,7.57,1.44,,0.9187998245471831,QE slide 14,check value and protocol in the original paper
+PPG-DaLiA,CurToSS,signal processing,2020,5.04,2.8,,0.6665223504244437,QE slide 14,check value and protocol in the original paper
+PPG-DaLiA,SpaMa,signal processing,2016,15.56,7.5,,0.9995256263101292,QE slide 14 (as reported by Reiss et al. 2019),check value and protocol in the original paper
+PPG-DaLiA,Schaeck et al.,signal processing,2017,20.45,7.1,,0.9995256263101292,QE slide 14 (as reported by Reiss et al. 2019),check value and protocol in the original paper
+PPG-DaLiA,WFPV (Temko),signal processing,2017,11.0,,,0.9995256263101292,QE talk script ('almost 11'),approximate; find the exact value and its source
+PPG-DaLiA,KID-PPG,deep learning,2024,2.85,1.07,,,QE slide 14,check value and protocol in the original paper
+PPG-DaLiA,EnhancePPG,deep learning,2024,3.54,,,,QE slide 14,check value and protocol in the original paper
+PPG-DaLiA,BeliefPPG,deep learning,2023,3.57,1.4,,,QE slide 14,check value and protocol in the original paper
+PPG-DaLiA,KID-PPG (adaptive + attention),deep learning,2024,3.7,2.09,,,QE slide 14,check value and protocol in the original paper
+PPG-DaLiA,Q-PPG / TEMPONet,deep learning,2021,4.36,,,0.5525018282211234,QE slide 14,check value and protocol in the original paper
+PPG-DaLiA,MH Conv-LSTM,deep learning,2021,6.28,3.5,,0.767166336562875,QE slide 14,check value and protocol in the original paper
+PPG-DaLiA,Deep PPG,deep learning,2019,7.65,4.2,,0.9320476669836667,QE slide 14,check value and protocol in the original paper
+IEEE SPC train,"WFPV-GA (ours), every window",this work,,3.196121989410008,2.3956977013281215,1.0,,this work,
+IEEE SPC train,"WFPV-GA (ours), gate",this work,,2.1132457817463792,1.0767477833490016,0.9687870797919524,,this work,
+IEEE SPC train,"WFPV-GA (ours), gate + conf >= 0.5",this work,,2.0479138906185628,1.0496541412633302,0.9421371618985276,,this work,
+IEEE SPC train,"WFPV-HMM (ours), every window",this work,,2.209687361453735,0.7496526688183923,1.0,,this work,
+IEEE SPC train,CurToSS,signal processing,2020,2.2,,,0.9551987772408731,QE slide 14,check value and protocol in the original paper
+IEEE SPC train,TAPIR,signal processing,2020,2.5,1.2,,0.9559358330372283,QE slide 14,check value and protocol in the original paper
+IEEE SPC train,BeliefPPG,deep learning,2023,1.75,0.8,,,QE slide 14,check value and protocol in the original paper
+IEEE SPC train,Deep PPG,deep learning,2019,4.0,5.4,,0.9864116974489207,QE slide 14,check value and protocol in the original paper
+IEEE SPC test,"WFPV-GA (ours), every window",this work,,9.062542493312069,5.810007957069946,1.0,,this work,
+IEEE SPC test,"WFPV-GA (ours), gate",this work,,3.061417545534373,1.5287869798612432,0.6874296819725025,,this work,
+IEEE SPC test,"WFPV-GA (ours), gate + conf >= 0.5",this work,,2.465558985609191,0.6993884511677633,0.6299163665251121,,this work,
+IEEE SPC test,"WFPV-HMM (ours), every window",this work,,6.283014347730954,4.525965279958141,1.0,,this work,
+IEEE SPC test,CurToSS,signal processing,2020,4.5,,,0.6727205651840691,QE slide 14,check value and protocol in the original paper
+IEEE SPC test,TAPIR,signal processing,2020,5.9,3.5,,0.7394166176989401,QE slide 14,check value and protocol in the original paper
+IEEE SPC test,WFPV (Temko),signal processing,2017,2.0,,,0.5025299176605424,QE talk script ('about 2'),approximate; find the exact value and its source
+IEEE SPC test,BeliefPPG,deep learning,2023,3.78,2.2,,0.6727205651840691,QE slide 14,check value and protocol in the original paper
+IEEE SPC test,Deep PPG,deep learning,2019,16.51,16.1,,0.9845964387671223,QE slide 14,check value and protocol in the original paper

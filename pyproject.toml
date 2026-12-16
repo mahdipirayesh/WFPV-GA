@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "wfpvga"
+version = "1.0.0"
+description = "Gait-aware WFPV wrist-PPG heart-rate estimation with a per-second confidence score"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = ["numpy>=2.0", "scipy>=1.13", "pandas>=2.2", "matplotlib>=3.8"]
+
+[project.optional-dependencies]
+galaxyppg = ["neurokit2>=0.2.10"]     # ECG reference of GalaxyPPG
+dev = ["pytest"]
+
+[tool.setuptools.packages.find]
+where = ["src"]

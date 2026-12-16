@@ -1,0 +1,4 @@
+raw_MAE: tuned better than Main code (default) in 9/15 subjects, mean change -1.07 BPM, Wilcoxon p = 0.073
+raw_MAE: tuned better than Main code, floor 40 in 13/15 subjects, mean change -0.60 BPM, Wilcoxon p = 0.00671
+gated_MAE: tuned better than Main code (default) in 9/15 subjects, mean change -1.01 BPM, Wilcoxon p = 0.107
+gated_MAE: tuned better than Main code, floor 40 in 10/15 subjects, mean change -0.17 BPM, Wilcoxon p = 0.33

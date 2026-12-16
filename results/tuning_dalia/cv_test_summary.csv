@@ -1,0 +1,6 @@
+,raw_MAE,raw_MAE,gated_MAE,gated_MAE,gated_coverage,gated_coverage
+,mean,std,mean,std,mean,std
+method,,,,,,
+Main code (default),9.98,3.23,6.82,2.26,71.66,12.22
+"Main code, floor 40",9.51,3.84,5.98,2.32,70.31,13.18
+Tuned (CV),8.91,3.65,5.81,2.37,72.48,12.58
