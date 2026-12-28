@@ -1,0 +1,27 @@
+dataset,method,year,family,parameters,mae,sd,reported,source,note
+PPG-DaLiA,"WFPV, published",2017,signal processing,tuned on SPC,10.7,3.8,1.0,Huang and Selvaraj 2020 (TAPIR paper),public WFPV code run on PPG-DaLiA by Huang and Selvaraj
+PPG-DaLiA,SpaMaPlus,2019,signal processing,cross validated,11.06,4.8,1.0,Reiss et al. 2019,
+PPG-DaLiA,CurToSS,2020,signal processing,tuned on data,5.04,2.81,1.0,Zhou and Selvaraj 2020,
+PPG-DaLiA,TAPIR,2020,signal processing,tuned on data,4.57,1.44,1.0,Huang and Selvaraj 2020,
+PPG-DaLiA,Crepaldi et al.,2025,signal processing,one setting,6.2,2.0,1.0,Crepaldi et al. 2025,
+PPG-DaLiA,Deep PPG,2019,deep learning,LOSO,7.65,4.2,1.0,Reiss et al. 2019,
+PPG-DaLiA,MH Conv-LSTM,2021,deep learning,LOSO,6.28,3.5,1.0,Wilkosz and Szczesna 2021,
+PPG-DaLiA,Q-PPG,2021,deep learning,4 folds,4.36,,1.0,Burrello et al. 2021,
+PPG-DaLiA,PULSE,2022,deep learning,4 folds,4.03,,1.0,Kasnesis et al. 2022,
+PPG-DaLiA,BeliefPPG,2023,deep learning,LOSO,3.57,1.4,1.0,Bieri et al. 2023,
+PPG-DaLiA,EnhancePPG,2025,deep learning,4 folds,3.54,,1.0,Benfenati et al. 2025,
+PPG-DaLiA,KID-PPG,2024,deep learning,LOSO,2.85,1.07,0.84,Kechris et al. 2024,after its own rejection (83.7% kept); 3.70 +- 2.09 BPM on every window
+IEEE SPC train,"WFPV, published",2017,signal processing,tuned on SPC,1.02,,1.0,Temko 2017,
+IEEE SPC train,SpaMaPlus,2019,signal processing,cross validated,4.25,5.9,1.0,Reiss et al. 2019,
+IEEE SPC train,CurToSS,2020,signal processing,tuned on data,2.2,,1.0,Zhou and Selvaraj 2020,
+IEEE SPC train,TAPIR,2020,signal processing,tuned on data,2.5,1.2,1.0,Huang and Selvaraj 2020,
+IEEE SPC train,Crepaldi et al.,2025,signal processing,one setting,6.5,3.6,1.0,Crepaldi et al. 2025,
+IEEE SPC train,Deep PPG,2019,deep learning,LOSO,4.0,5.4,1.0,Reiss et al. 2019,
+IEEE SPC train,BeliefPPG,2023,deep learning,LOSO,1.75,0.8,1.0,Bieri et al. 2023,
+IEEE SPC test,"WFPV, published",2017,signal processing,tuned on SPC,2.95,,1.0,Temko 2017,online variant; 1.97 is Temko's figure over all 23 recordings
+IEEE SPC test,SpaMaPlus,2019,signal processing,cross validated,12.31,15.5,1.0,Reiss et al. 2019,
+IEEE SPC test,CurToSS,2020,signal processing,tuned on data,4.5,,1.0,Zhou and Selvaraj 2020,
+IEEE SPC test,TAPIR,2020,signal processing,tuned on data,5.9,3.5,1.0,Huang and Selvaraj 2020,
+IEEE SPC test,Crepaldi et al.,2025,signal processing,one setting,10.8,9.6,1.0,Crepaldi et al. 2025,
+IEEE SPC test,Deep PPG,2019,deep learning,LOSO,16.51,16.1,1.0,Reiss et al. 2019,
+IEEE SPC test,BeliefPPG,2023,deep learning,LOSO,3.78,2.2,1.0,Bieri et al. 2023,

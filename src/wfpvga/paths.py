@@ -25,4 +25,5 @@ GALAXY_CACHE = CACHE / 'galaxyppg'
 TABLES = RESULTS / 'tables'
 FIGURES = RESULTS / 'figures'
 TUNING = RESULTS / 'tuning_dalia'
-PAPER = RESULTS / 'paper'
+PAPER = RESULTS / 'paper'          # the arXiv paper's figures and tables (scripts/paper_results.py)
+EXTENDED = RESULTS / 'extended'    # the extended tables and figures (scripts/extended_results.py)

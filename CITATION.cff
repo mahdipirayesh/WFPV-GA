@@ -1,10 +1,11 @@
 cff-version: 1.2.0
-message: "If you use this software or its results, please cite it as below."
-title: "WFPV-GA: gait-aware wrist-PPG heart-rate estimation with a per-second confidence"
+message: "If you use this software or its results, please cite the paper below."
+title: "WFPV-GA: gait-aware wrist PPG heart rate estimation with per-second confidence"
 version: 1.0.0
 date-released: "2026-12-16"
 license: MIT
-repository-code: "https://github.com/mahdipirayesh/wfpv-ga"
+repository-code: "https://github.com/mahdipirayesh/WFPV-GA"
+url: "https://arxiv.org/abs/2612.26273"
 authors:
   - family-names: "Pirayesh Shirazi Nejad"
     given-names: "Mahdi"
@@ -13,11 +14,13 @@ keywords:
   - photoplethysmography
   - heart rate
   - motion artifacts
+  - gait
+  - hidden Markov model
   - selective prediction
-  - wearables
+  - wearable sensors
 preferred-citation:
-  type: unpublished
-  title: "Heart Rate Estimation from Wrist Photoplethysmography During Walking and Running, with Selective Reporting by Posterior Confidence"
+  type: article
+  title: "Gait-Aware Signal Processing Approach to Wrist PPG Heart Rate Estimation with Per-Second Confidence"
   authors:
     - family-names: "Pirayesh Shirazi Nejad"
       given-names: "Mahdi"
@@ -25,8 +28,17 @@ preferred-citation:
       given-names: "MohammadNavid"
     - family-names: "Miao"
       given-names: "Ning"
+    - family-names: "Liang"
+      given-names: "Zequan"
     - family-names: "Kay"
       given-names: "Edwin"
     - family-names: "Homayoun"
       given-names: "Houman"
+  journal: "arXiv preprint"
   year: 2026
+  doi: "10.48550/arXiv.2612.26273"
+  url: "https://arxiv.org/abs/2612.26273"
+  identifiers:
+    - type: other
+      value: "arXiv:2612.26273"
+      description: "arXiv identifier (eess.SP)"

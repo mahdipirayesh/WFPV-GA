@@ -34,7 +34,7 @@ Methods that withhold estimates are scored on what they report, so every MAE com
   comparison; the best shift, chosen with the reference, is reported as an optimistic bound for the E4.
 - **Paired comparisons.** Every window against every window, and WFPV-GA gate + conf against the E4 on exactly
   the windows WFPV-GA reports. Per-subject MAE, subject bootstrap CI, Wilcoxon signed-rank test
-  (`dalia_e4_tests.csv`, paper tables T11 and T12).
+  (`dalia_e4_tests.csv`, extended tables T11 and T12; Table III of the paper).
 
 ## Metrics
 

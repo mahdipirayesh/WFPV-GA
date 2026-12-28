@@ -219,8 +219,8 @@ def fig_calibration(cals):
 def main():
     TAB.mkdir(parents=True, exist_ok=True)
     FIG.mkdir(parents=True, exist_ok=True)
-    for f in TAB.glob('*.csv'):                  # outputs of an earlier layout would be misleading
-        f.unlink()
+    # results/tables/ also holds the Empatica E4 tables of dalia_e4_native.py (needs the raw data), so this
+    # script overwrites its own files and deletes nothing.
     data = load_windows()
 
     bench, per_rows = [], []

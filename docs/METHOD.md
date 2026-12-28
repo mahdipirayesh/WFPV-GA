@@ -6,6 +6,10 @@ after Temko (IEEE TBME 2017). While the accelerometer shows rhythmic gait (walki
 module takes over. The gait module's tracker is a hidden Markov model (HMM). Its posterior gives a confidence
 for every second, which this work uses to decide which estimates to report.
 
+**Names.** The paper calls the WFPV path simply "WFPV". The code and the extended results call it "WFPV v2"
+(`wfpv_v2`, `wfpv_nogait`, method `nogait`). In the paper, "WFPV-GA" always means the final model: the rejection
+gate AND confidence >= 0.5 (`select(out)`).
+
 Code: [`src/wfpvga/wfpv.py`](../src/wfpvga/wfpv.py) (WFPV v2, rejection gate),
 [`gait.py`](../src/wfpvga/gait.py) (gait detection, gait phase, cancellation),
 [`tracker.py`](../src/wfpvga/tracker.py) (emission, HMM),

@@ -1,0 +1,6 @@
+Method,Rep.,MAE (BPM),Correct,Useful
+**WFPV-GA**,67%,**5.06 ± 2.35**,**88%**,60%
+Empatica E4 own HR,100%,9.65 ± 3.23,69%,69%
+"Empatica E4 own HR, shifted 41 s *",100%,8.28 ± 3.38,77%,76%
+*On the windows WFPV-GA reports:* Empatica E4 own HR,67%,9.14 ± 3.34,72%,49%
+"*On the windows WFPV-GA reports:* Empatica E4 own HR, shifted 41 s *",67%,7.47 ± 3.16,81%,55%

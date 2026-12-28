@@ -1,10 +1,12 @@
 """
-Every table and figure of the paper, built from the per-window results.
+The extended results: every table and figure of the full analysis, built from the per-window results.
+The arXiv paper uses a subset of these numbers; its own figures and tables come from scripts/paper_results.py,
+which runs after this script.
 
 Reads results/windows_*.csv, results/tables/{group_summary,tracker_comparison}.csv,
-results/tuning_dalia/*, results/tables/dalia_e4_*.csv, paper_inputs/literature_from_qe_slides.csv.
-Writes results/paper/tables/T*.{csv,md,tex}, results/paper/figures/F*.{pdf,png},
-results/paper/headline_numbers.json.
+results/tuning_dalia/*, results/tables/dalia_e4_*.csv, paper_inputs/literature.csv.
+Writes results/extended/tables/T*.{csv,md,tex}, results/extended/figures/F*.{pdf,png},
+results/extended/headline_numbers.json (checked by scripts/verify.py).
 
 Cohorts of the paper
   PPG-DaLiA (15 subjects)         WFPV-GA with the setting chosen by 3-fold subject-wise CV
@@ -13,7 +15,7 @@ Cohorts of the paper
   GalaxyPPG held-out (P13-P24)    main setting; P02-P12 were used to design WFPV-GA
 Secondary rows: PPG-DaLiA with the main setting (no tuning on DaLiA at all) and GalaxyPPG all 23.
 
-usage: python scripts/paper_assets.py
+usage: python scripts/extended_results.py
 """
 import json
 import re
@@ -36,7 +38,7 @@ from wfpvga.datasets.galaxyppg import TEST as GAL_TEST  # noqa: E402
 from wfpvga.evaluation import (summarize, all_true, keep_top_fraction, risk_coverage, auroc,  # noqa: E402
                                calibration, bootstrap_ci, holm, score)
 
-OUT = paths.PAPER
+OUT = paths.EXTENDED
 TABD, FIGD = OUT / 'tables', OUT / 'figures'
 
 # palette: validated categorical slots 1-3 + neutrals; one meaning per colour across all figures
@@ -421,7 +423,7 @@ def t7_trackers(R, tc):
 
 
 def t8_literature(R):
-    lit = pd.read_csv(paths.REPO / 'paper_inputs' / 'literature_from_qe_slides.csv')
+    lit = pd.read_csv(paths.REPO / 'paper_inputs' / 'literature.csv')
     by = {r['label']: r for r in R}
     target = {'PPG-DaLiA': 'PPG-DaLiA', 'IEEE SPC train': 'IEEE SPC train', 'IEEE SPC test': 'IEEE SPC test'}
     rows = []
@@ -439,23 +441,23 @@ def t8_literature(R):
             ok = sw[sw.mae_mean <= x.mae]
             reach = ok.coverage_mean.max() if len(ok) else np.nan
             rows.append({'dataset': ds, 'method': x.method, 'family': x.family, 'year': x.year, 'mae': x.mae, 'sd': x.sd,
-                         'coverage': np.nan, 'wfpv_ga_coverage_at_this_mae': reach, 'source': x.source,
-                         'verify_note': x.verify_note})
+                         'coverage': x.reported, 'wfpv_ga_coverage_at_this_mae': reach, 'source': x.source,
+                         'verify_note': x.note if isinstance(x.note, str) else ''})
     df = pd.DataFrame(rows)
     md, tex = [], []
     for _, x in df.iterrows():
         for out, tx in ((md, False), (tex, True)):
             pct = '\\%' if tx else '%'
-            cov = f"{100 * x.coverage:.0f}{pct}" if not np.isnan(x.coverage) else 'all (assumed)'
+            cov = f"{100 * x.coverage:.0f}{pct}"
             reach = (f"{100 * x.wfpv_ga_coverage_at_this_mae:.0f}{pct}" if not np.isnan(x.wfpv_ga_coverage_at_this_mae)
                      else ('-' if x.family == 'this work' else 'not reached'))
             name = x.method.replace('>=', '$\\geq$') if tx else x.method
             out.append({'Dataset': x.dataset, 'Method': name + (f' ({x.year})' if x.year else ''), 'Family': x.family,
                         'MAE': pm(x.mae, x.sd if not np.isnan(x.sd) else None, tex=tx), 'Windows reported': cov,
                         'WFPV-GA share at this MAE': reach})
-    T = Table('T8_literature', 'Comparison with published results. Literature values are transcribed from the thesis-proposal '
-              'slides and must be checked against each paper (protocol, subject split, averaging). Published methods '
-              'report every window; the last column gives the largest share of windows WFPV-GA can report (gate AND '
+    T = Table('T8_literature', 'Comparison with published results, as reported in each paper (the values of Table IV of '
+              'the arXiv paper, paper_inputs/literature.csv). Published methods report every window except KID-PPG '
+              '(84%); the last column gives the largest share of windows WFPV-GA can report (gate AND '
               'confidence $\\geq$ t, or confidence $\\geq$ t, t swept) with a mean per-subject MAE no higher than the '
               "method's.", 'tab:literature')
     T.write(df, pd.DataFrame(md), pd.DataFrame(tex), colspec='llllcc')

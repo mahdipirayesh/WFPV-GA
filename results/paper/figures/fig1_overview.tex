@@ -1,0 +1,53 @@
+% Fig. 1 of the paper: structure of WFPV-GA. Compile with: pdflatex fig1_overview.tex
+% fig1_overview.png is this diagram rendered from the arXiv PDF at 300 dpi.
+\documentclass[border=6pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,calc}
+\definecolor{coreg}{HTML}{6B7280}
+\definecolor{gablue}{HTML}{2A78D6}
+\definecolor{rporange}{HTML}{EE7733}
+\begin{document}
+\begin{tikzpicture}[font=\small, >={Stealth[length=2.2mm]},
+  box/.style={draw, rounded corners=2pt, align=center, minimum height=13mm, text width=26mm, inner sep=2pt, line width=0.8pt},
+  wf/.style={box, draw=coreg, fill=coreg!8},
+  gm/.style={box, draw=gablue, fill=gablue!8},
+  rp/.style={box, draw=rporange, fill=rporange!10},
+  io/.style={box, draw=black!55, fill=white},
+  lab/.style={font=\footnotesize, inner sep=1.5pt}]
+  \node[io] (in) at (0,-2.1) {Wrist PPG and\\triaxial ACC\\(25\,Hz)};
+  \node[wf] (w1) at (3.2,0) {Bandpass FIR;\\8\,s spectra;\\Wiener gains\\(ACC noise)};
+  \node[wf] (w2) at (6.4,0) {Peak search\\around last\\estimate; phase\\vocoder};
+  \node[io] (sel) at (9.6,0) {Selector\\gait: HMM arg\,max\\rest: WFPV peak};
+  \node[wf] (w3) at (12.8,0) {Jump damping;\\three point\\smoothing\\$\rightarrow$ estimate $\widehat{h}_t$};
+  \node[wf] (gate) at (16.0,0) {Rejection gate:\\change $>$5/10/15\,BPM\\over 1/2/3\,s};
+  \node[gm] (g1) at (3.2,-4.2) {Gait detection;\\step rate $f_{\mathrm{st}}$;\\gait phase $\phi$};
+  \node[gm] (g2) at (6.4,-4.2) {LMS canceller\\with references\\at $k\phi$, $k\!=\!\tfrac12,1,\tfrac32,2$};
+  \node[gm] (g3) at (9.6,-4.2) {12\,s spectrum;\\contrast emission\\during gait};
+  \node[gm] (g4) at (12.8,-4.2) {HMM forward\\filter; exercise\\prior during gait};
+  \node[rp] (conf) at (16.0,-4.2) {Confidence $c_t$:\\posterior mass\\within $\pm$5\,BPM\\of $\widehat{h}_t$};
+  \node[rp] (rule) at (19.3,-2.1) {Report $\widehat{h}_t$ if\\gate passes and\\$c_t \geq 0.5$};
+  \node[lab, align=center] (out) at (21.9,-2.1) {HR or\\no value};
+  \draw[->] (in.north) |- node[lab, pos=0.75, above]{PPG, ACC} (w1.west);
+  \draw[->] (in.south) |- node[lab, pos=0.75, above]{ACC} (g1.west);
+  \draw[->] (in.west) -- ++(-0.5,0) |- (-0.5,-6.0) -| node[lab, pos=0.25, below]{PPG (0.5 to 4\,Hz)} (g2.south);
+  \draw[->] (w1) -- (w2); \draw[->] (w2) -- (sel); \draw[->] (sel) -- (w3); \draw[->] (w3) -- (gate);
+  \draw[->, dashed] (w3.north) to[bend right=22] node[lab, above]{tracking history} (w2.north);
+  \draw[->] (g1) -- (g2); \draw[->] (g2) -- (g3); \draw[->] (g3) -- (g4);
+  \draw[->] (g4) -- node[lab, above]{$b_t$} (conf);
+  \draw[->] ([xshift=-4mm]g4.north) |- (10.0,-2.35) -- ([xshift=4mm]sel.south);
+  \node[lab, align=center] at (11.2,-2.05) {arg\,max};
+  \draw[->, dashed] (g1.north) |- (9.2,-2.75) -- ([xshift=-4mm]sel.south);
+  \node[lab] at (5.6,-2.5) {gait flag};
+  \draw[->] ([xshift=4mm]w3.south) |- (15.6,-1.6) -- ([xshift=-4mm]conf.north);
+  \node[lab] at (14.6,-1.35) {$\widehat{h}_t$};
+  \draw[->] (gate.east) -| (rule.north);
+  \draw[->] (conf.east) -| (rule.south);
+  \draw[->] (rule.east) -- (out.west);
+  \node[font=\footnotesize\bfseries, text=coreg] at (4.8,1.15) {WFPV path};
+  \node[font=\footnotesize\bfseries, text=gablue] at (4.8,-5.35) {Gait module};
+  \node[font=\footnotesize\bfseries, text=rporange] at (19.3,-0.55) {Reporting rule};
+\end{tikzpicture}
+\end{document}
